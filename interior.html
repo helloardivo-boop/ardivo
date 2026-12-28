@@ -463,8 +463,40 @@
   </div>
 </div>
 
+<section class="bean-section" style="background:var(--dark)">
+  <div class="bean-content">
+    <p class="sec-label">INTERIOR</p>
+    <h2 class="sec-title">인테리어</h2>
+    <p class="sec-desc">보기 좋은 공간을 넘어, 일하기 편한 매장을 만듭니다. 머신 자리와 동선부터 함께 봅니다.</p>
+    <div class="bean-points">
+      <div class="bean-point">
+        <span class="point-num">01</span>
+        <div class="point-text">
+          <h4>공간 · 동선 설계</h4>
+          <p>머신과 작업대 위치를 먼저 잡습니다.</p>
+        </div>
+      </div>
+      <div class="bean-point">
+        <span class="point-num">02</span>
+        <div class="point-text">
+          <h4>도면 · 시공</h4>
+          <p>도면을 확인한 뒤 협력 업체와 시공을 진행합니다.</p>
+        </div>
+      </div>
+      <div class="bean-point">
+        <span class="point-num">03</span>
+        <div class="point-text">
+          <h4>오픈 준비</h4>
+          <p>장비 배치와 세팅까지 이어서 챙깁니다.</p>
+        </div>
+      </div>
+    </div>
+    <a href="contact.html" class="sec-btn">인테리어 상담 <span>→</span></a>
+  </div>
+</section>
+
 <section class="hs" id="interior"><div class="hs-pin">
-  <div class="hs-head"><p class="sec-label">INTERIOR</p><h2>머신과 동선까지 보는 인테리어</h2><a href="contact.html" class="sec-btn">인테리어 상담 <span>→</span></a></div>
+  <div class="hs-head"><p class="sec-label">INTERIOR</p><h2>시공 사례</h2><a href="contact.html" class="sec-btn">인테리어 상담 <span>→</span></a></div>
   <div class="hs-track"><figure><img src="img/i_work.jpg" alt="인테리어 시공 현장" width="1600" height="739"><figcaption>공사 중</figcaption></figure><figure><img src="img/i_done.jpg" alt="인테리어 시공 현장" width="1496" height="1496"><figcaption>완성</figcaption></figure><figure><img src="img/i_long.jpg" alt="인테리어 시공 현장" width="1496" height="920"></figure><figure><img src="img/i_wood.jpg" alt="인테리어 시공 현장" width="1496" height="1496"></figure><figure><img src="img/i_night.jpg" alt="인테리어 시공 현장" width="1800" height="1350"></figure><figure><img src="img/i_comm1.jpg" alt="인테리어 시공 현장" width="1600" height="1200"></figure><figure><img src="img/i_comm2.jpg" alt="인테리어 시공 현장" width="1600" height="1200"></figure><figure><img src="img/i_bench.jpg" alt="인테리어 시공 현장" width="1496" height="1496"></figure><figure><img src="img/i_window.jpg" alt="인테리어 시공 현장" width="1600" height="1200"></figure><figure><img src="img/i_room.jpg" alt="인테리어 시공 현장" width="1600" height="900"></figure><figure><img src="img/i_granite.jpg" alt="인테리어 시공 현장" width="1600" height="901"></figure><figure><img src="img/i_green.jpg" alt="인테리어 시공 현장" width="438" height="584"></figure><figure><img src="img/i_poster.jpg" alt="인테리어 시공 현장" width="1600" height="1200"></figure></div>
   <div class="hs-prog"><b></b></div>
 </div></section>
@@ -553,5 +585,7 @@ addEventListener('scroll',move,{passive:true});addEventListener('resize',size);a
   });
 </script>
 
+<style>.bean-content>*{opacity:0;transform:translateY(36px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}.bean-content.in>*{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.bean-content>*{opacity:1;transform:none;transition:none}}</style>
+<script>(function(){var e=document.querySelector('.bean-content');if(e)new IntersectionObserver(function(x,o){if(x[0].isIntersecting){e.classList.add('in');o.disconnect()}},{threshold:.15}).observe(e)})();</script>
 </body>
 </html>

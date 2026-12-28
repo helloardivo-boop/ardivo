@@ -463,8 +463,40 @@
   </div>
 </div>
 
+<section class="bean-section" style="background:var(--dark)">
+  <div class="bean-content">
+    <p class="sec-label">FOOD</p>
+    <h2 class="sec-title">생지 · 에그타르트</h2>
+    <p class="sec-desc">커피 곁에 놓기 좋은 베이커리를 고릅니다. 매장에서 구워 바로 낼 수 있는 상품 위주로 준비합니다.</p>
+    <div class="bean-points">
+      <div class="bean-point">
+        <span class="point-num">01</span>
+        <div class="point-text">
+          <h4>냉동 생지</h4>
+          <p>전문 인력 없이도 매장에서 구워 낼 수 있습니다.</p>
+        </div>
+      </div>
+      <div class="bean-point">
+        <span class="point-num">02</span>
+        <div class="point-text">
+          <h4>에그타르트</h4>
+          <p>커피와 함께 내기 좋은 디저트입니다.</p>
+        </div>
+      </div>
+      <div class="bean-point">
+        <span class="point-num">03</span>
+        <div class="point-text">
+          <h4>납품 상담</h4>
+          <p>필요한 수량과 받는 주기를 함께 정합니다.</p>
+        </div>
+      </div>
+    </div>
+    <a href="contact.html" class="sec-btn">납품 문의 <span>→</span></a>
+  </div>
+</section>
+
 <section class="hs" id="bakery"><div class="hs-pin">
-  <div class="hs-head"><p class="sec-label">BAKERY</p><h2>이탈리아 스타일 생지 · 에그타르트</h2><a href="contact.html" class="sec-btn">납품 문의 <span>→</span></a></div>
+  <div class="hs-head"><p class="sec-label">BAKERY</p><h2>이탈리아 스타일 베이커리</h2><a href="contact.html" class="sec-btn">납품 문의 <span>→</span></a></div>
   <div class="hs-track"><figure><img src="img/p1.jpg" alt="베이커리 연출 사진 1" width="1600" height="655"></figure><figure><img src="img/p4.jpg" alt="베이커리 연출 사진 4" width="901" height="1600"></figure><figure><img src="img/p3.jpg" alt="베이커리 연출 사진 3" width="1280" height="1600"></figure><figure><img src="img/p2.jpg" alt="베이커리 연출 사진 2" width="1600" height="1200"></figure></div>
   <p class="hs-note">사진은 참고용 연출 이미지로, 실제 납품 상품과 다를 수 있습니다.</p>
   <div class="hs-prog"><b></b></div>
@@ -554,5 +586,7 @@ addEventListener('scroll',move,{passive:true});addEventListener('resize',size);a
   });
 </script>
 
+<style>.bean-content>*{opacity:0;transform:translateY(36px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}.bean-content.in>*{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.bean-content>*{opacity:1;transform:none;transition:none}}</style>
+<script>(function(){var e=document.querySelector('.bean-content');if(e)new IntersectionObserver(function(x,o){if(x[0].isIntersecting){e.classList.add('in');o.disconnect()}},{threshold:.15}).observe(e)})();</script>
 </body>
 </html>
