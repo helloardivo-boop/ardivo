@@ -1,0 +1,19 @@
+# 아르디보 (ARDIVO)
+
+> 아르디보(ARDIVO)는 커피머신 판매·설치, 카페 원두 납품, 냉동 생지·에그타르트, 카페 인테리어를 함께하는 커피 전문 업체입니다.
+
+- 전화: 010-3094-8566
+- 이메일: hello.ardivo@gmail.com
+- 주소: 경기도 시흥시 수풀안길 9-36, 315호
+
+## 서비스
+- [커피머신 판매·설치](https://ardivo.co.kr/coffee.html): 빅토리아 아르두이노, 산레모, 아스토리아 등 하이엔드 커피머신을 매장에 맞게 제안하고 설치합니다.
+- [카페 원두 납품](https://ardivo.co.kr/bean.html): 카페와 사무실에 원두를 납품합니다. 커스텀 블렌드, 싱글오리진, 디카페인 원두 상담.
+- [냉동 생지·에그타르트 납품](https://ardivo.co.kr/products.html): 카페에서 바로 구워 내는 냉동 생지와 에그타르트 납품 상담.
+- [카페 인테리어](https://ardivo.co.kr/interior.html): 머신 자리와 동선부터 보는 카페 인테리어. 공간 설계, 도면, 시공, 오픈 준비까지 상담합니다.
+
+## 안내
+- [아르디보 소개](https://ardivo.co.kr/about.html)
+- [진행 방식](https://ardivo.co.kr/process.html)
+- [문의](https://ardivo.co.kr/contact.html)
+- [카페 창업 무료 도구](https://ardivo.co.kr/studio.html)
