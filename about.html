@@ -508,6 +508,47 @@
     .hamburger { display: flex; }
     .mobile-menu { display: flex; }
   }
+
+  .tl-section { max-width: 920px; margin: 0 auto; padding: 100px 40px; font-family: 'Pretendard Variable', Pretendard, sans-serif; }
+  .tl-head { text-align: center; margin-bottom: 72px; word-break: keep-all; }
+  .tl-since { font-family: 'Cinzel', serif; letter-spacing: 6px; color: var(--silver); font-size: 15px; }
+  .tl-since b { display: block; font-size: clamp(64px, 14vw, 128px); color: var(--cream); line-height: 1.15; letter-spacing: 4px; }
+  .tl-head h3 { font-size: 22px; font-weight: 400; color: var(--cream-dim); line-height: 1.7; margin-top: 12px; }
+  .tl { list-style: none; position: relative; margin: 0; padding: 0; }
+  .tl::before, .tl-line { content: ''; position: absolute; left: 190px; top: 8px; bottom: 8px; width: 1px; background: rgba(245,239,230,.14); }
+  .tl-line { background: var(--red); bottom: auto; height: 0; width: 2px; margin-left: -.5px; }
+  .tl-item { display: grid; grid-template-columns: 160px 1fr; column-gap: 62px; position: relative; padding-bottom: 52px; word-break: keep-all; }
+  .tl-item:last-child { padding-bottom: 0; }
+  .tl-item::after { content: ''; position: absolute; left: 185px; top: 8px; width: 11px; height: 11px; border-radius: 50%; background: var(--dark); border: 1px solid var(--silver); transition: .4s; z-index: 1; }
+  .tl-item.on::after { background: var(--red); border-color: var(--red); }
+  .tl-year { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--silver); text-align: right; line-height: 1.2; white-space: nowrap; }
+  .tl-item h4 { font-size: 19px; color: var(--cream); margin: 0 0 8px; }
+  .tl-item div p { font-size: 15px; color: var(--cream-dim); line-height: 1.8; }
+  .tl-sub { list-style: none; margin: 0; padding: 0; font-size: 15px; color: var(--cream-dim); text-align: left; }
+  .tl-sub li { display: flex; gap: 14px; padding: 9px 0; border-bottom: 1px solid rgba(245,239,230,.1); }
+  .tl-sub li:last-child { border-bottom: 0; }
+  .tl-sub b { min-width: 56px; color: var(--cream); font-weight: 600; }
+  .tl-item.now h4 { font-family: 'Cinzel', serif; letter-spacing: 4px; font-size: 26px; }
+  .js-tl .tl-item > * { opacity: 0; transform: translateY(16px); transition: opacity .7s, transform .7s; }
+  .js-tl .tl-item.on > * { opacity: 1; transform: none; }
+  @media (max-width: 768px) {
+    .tl-section { padding: 64px 24px; }
+    .tl-head h3 { font-size: 18px; }
+    .tl::before, .tl-line { left: 5px; }
+    .tl-item { display: block; padding-left: 34px; padding-bottom: 40px; }
+    .tl-item::after { left: 0; top: 6px; }
+    .tl-item p, .tl-item h4 { text-align: left !important; }
+    .tl-year { text-align: left; font-size: 20px; margin-bottom: 6px; }
+  }
+  .cr-section { max-width: 1000px; margin: 0 auto; padding: 0 40px 100px; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; font-family: 'Pretendard Variable', Pretendard, sans-serif; word-break: keep-all; }
+  .cr-col h4 { font-size: 14px; letter-spacing: 2px; color: var(--red); margin-bottom: 14px; text-align: left !important; }
+  .cr-col ul { list-style: none; margin: 0; padding: 0; }
+  .cr-col li { font-size: 14px; line-height: 1.7; color: var(--cream-dim); padding: 11px 0; border-bottom: 1px solid rgba(245,239,230,.1); text-align: left !important; }
+  @media (max-width: 768px) { .cr-section { grid-template-columns: 1fr; gap: 40px; padding: 0 24px 64px; } }
+  .page-title { word-break: keep-all; }
+  @media (max-width: 768px) { .page-hero-inner { width: 100%; padding-left: 16px !important; padding-right: 16px !important; } .page-title { font-size: 20px !important; line-height: 1.7 !important; max-width: none !important; } }
+  .tl-head h3 { font-size: clamp(26px, 4vw, 38px); color: var(--cream); margin-top: 16px; }
+  .tl-item { padding-bottom: 36px; }
 </style>
 </head>
 <body>
@@ -572,52 +613,33 @@
     <p class="page-slogan"><span>INSPIRED</span> BY ITALIAN CULTURE.</p>
     <div class="hero-divider"></div>
     <p class="page-label">ABOUT ARDIVO</p>
-    <h1 class="page-title">엔지니어의 눈으로 진단하고,<br>전문가의 손으로 완성합니다.</h1>
+    <h1 class="page-title">커피를 이해하는 것에서,<br>더 나은 라이프스타일을 만드는 것까지.</h1>
   </div>
 </div>
 
 <!-- ABOUT CONTENT -->
-<section class="about-section">
-  <div class="about-grid">
-    <div class="about-block">
-      <h3>커피를 <span>가장 깊이</span> 아는 파트너</h3>
-      <p>ARDIVO는 단순한 납품 업체가 아닙니다. 커피머신 엔지니어 경력을 통해 장비의 원리와 유지보수를 이해하고, 카페 컨설턴트로서 수많은 현장을 경험한 전문가가 직접 운영합니다.</p>
-      <p>여러 업체를 찾아다닐 필요 없습니다. 원두, 머신, 인테리어, 디저트, 컨설팅 — ARDIVO 하나로 충분합니다.</p>
-      <p>UCEI 유럽바리스타커피 공인 자격증 보유 및 발급이 가능하며, 바리스타 교육도 함께 제공합니다.</p>
-    </div>
-    <div class="about-block">
-      <div class="strength-list">
-        <div class="strength-item">
-          <span class="strength-num">01</span>
-          <div class="strength-content">
-            <h4>커피머신 엔지니어 경력</h4>
-            <p>장비의 원리부터 유지보수까지, 가장 정확한 머신 진단과 제안이 가능합니다.</p>
-          </div>
-        </div>
-        <div class="strength-item">
-          <span class="strength-num">02</span>
-          <div class="strength-content">
-            <h4>카페 컨설턴트 경력</h4>
-            <p>수많은 카페 창업 현장을 경험한 실전 컨설팅으로 실질적인 방향을 제시합니다.</p>
-          </div>
-        </div>
-        <div class="strength-item">
-          <span class="strength-num">03</span>
-          <div class="strength-content">
-            <h4>원스톱 서비스</h4>
-            <p>원두, 머신, 인테리어, 디저트, 교육까지 하나의 파트너가 모두 책임집니다.</p>
-          </div>
-        </div>
-        <div class="strength-item">
-          <span class="strength-num">04</span>
-          <div class="strength-content">
-            <h4>UCEI 공인 자격증</h4>
-            <p>유럽바리스타커피 공인 자격증 보유 및 발급이 가능한 교육 전문가입니다.</p>
-          </div>
-        </div>
-      </div>
-    </div>
+<section class="tl-section">
+  <div class="tl-head">
+    <p class="tl-since">ARDIVO FIELD RECORD</p>
+    <h3>현장에서 쌓아온 기록</h3>
   </div>
+  <ol class="tl">
+    <span class="tl-line" aria-hidden="true"></span>
+      <li class="tl-item"><p class="tl-year">2008 — 2017</p><div><h4>카페 현장 · 로스팅 · 대형 카페 점장</h4></div></li>
+      <li class="tl-item"><p class="tl-year">2015</p><div><h4>베트남 생두 산지 방문</h4></div></li>
+      <li class="tl-item"><p class="tl-year">2017 — 지금</p><div><h4>커피머신 엔지니어</h4></div></li>
+      <li class="tl-item"><p class="tl-year">2017</p><div><h4>롯데 팝업 행사 진행</h4><p>5곳 입점 관리·운영</p><ul class="tl-sub"><li><b>노원</b></li><li><b>여주</b></li><li>그 외 3곳</li></ul></div></li>
+      <li class="tl-item"><p class="tl-year">2018 — 2021</p><div><h4>클래시크 카페 운영</h4><ul class="tl-sub"><li>자체 상품 개발</li></ul></div></li>
+      <li class="tl-item"><p class="tl-year">2020</p><div><h4>지자체 상품·상권 개발 참여</h4><ul class="tl-sub"><li><b>청주</b>농수산물 살리기 컨설팅·교육</li><li><b>중랑구</b>약 40점포 상권컨설팅</li><li><b>시흥시</b>약 40점포 상권컨설팅</li></ul></div></li>
+      <li class="tl-item"><p class="tl-year">2020 — 지금</p><div><h4>외식창업 컨설턴트</h4></div></li>
+      <li class="tl-item"><p class="tl-year">2023 — 2025</p><div><h4>휴게소 납품 · 교육</h4><p>상품이 준비되면 지금도 바로 납품할 수 있습니다.</p><ul class="tl-sub"><li><b>신탄진</b></li><li><b>용인처인</b></li><li><b>행담도</b></li><li>등 약 50곳</li></ul></div></li>
+      <li class="tl-item now"><p class="tl-year">2025</p><div><h4>ARDIVO</h4></div></li>
+  </ol>
+</section>
+
+<section class="cr-section">
+  <div class="cr-col"><h4>대회 심사 · 운영</h4><ul><li>유럽바리스타 자격 UCEI 심사위원</li><li>한국커피문화진흥원 KCCA 자격 심사위원</li><li>2019 더 바리스타리그 테크니션 위원</li><li>2020 라떼아트 스로우다운 심사위원</li><li>2020 WORLD THE BARISTA LEAGUE 운영진·기술심사위원</li><li>2020, 2021 KBC 코리아바리스타챔피언십 운영진·기술심사위원</li><li>2021 SCA CTG 심사위원 · C-TECH 기술위원</li></ul></div>
+  <div class="cr-col"><h4>자격 · 교육</h4><ul><li>국제커피협회 시험감독관</li><li>한국바리스타협회 1·2급</li><li>이탈리아 에스프레소 · 국제 소믈리에 · 워터 소믈리에</li><li>커피품질평가사 · 커피로스팅 마스터 · 티 소믈리에 1급 (한국커피바리스타협의회)</li><li>KCMA 한국커피머신아카데미 엔지니어</li><li>RANCILIO GROUP Temperature Profiling Lab Course</li><li>RANCILIO GROUP Machine Training Course</li><li>RANCILIO GROUP EGRO Training Course</li></ul></div>
 </section>
 
 <!-- BRAND STORY -->
@@ -721,6 +743,20 @@
       mobileMenu.classList.remove('open');
     }
   });
+</script>
+<script>
+(function(){
+  var tl=document.querySelector('.tl'); if(!tl) return;
+  var items=tl.querySelectorAll('.tl-item'), line=tl.querySelector('.tl-line');
+  tl.classList.add('js-tl');
+  function run(){
+    var mark=window.innerHeight*0.8, r=tl.getBoundingClientRect(), h=0;
+    var end=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4;
+    items.forEach(function(it){ if(end||it.getBoundingClientRect().top<mark) it.classList.add('on'); });
+    line.style.height=Math.max(0,Math.min(r.height-16,mark-r.top))+'px';
+  }
+  addEventListener('scroll',run,{passive:true}); addEventListener('resize',run); run();
+})();
 </script>
 </body>
 </html>
