@@ -230,8 +230,6 @@
     .mobile-menu { display: flex; }
   }
 
-
-
   .rv { }
   .js .rv { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
   .js .rv.in { opacity: 1; transform: none; }
@@ -352,7 +350,6 @@
     .mobile-menu { display: flex; }
   }
 
-
   .pt-list { list-style: none; margin-top: 8px; }
   .pt-list li { font-size: 14px; line-height: 1.9; padding: 9px 0 9px 22px; position: relative; border-top: 1px solid rgba(192,192,192,.08); word-break: keep-all; font-weight: 300; }
   .pt-list li::before { content: ''; position: absolute; left: 0; top: 18px; width: 6px; height: 6px; background: var(--red); border-radius: 50%; }
@@ -370,13 +367,14 @@
     <a href="index.html"><img src="logo.png" alt="ARDIVO"></a>
   </div>
   <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
     <li><a href="about.html">ABOUT</a></li>
-    <li><a href="consulting.html">CONSULTING</a></li>
-    <li><a href="apartment.html">APARTMENT</a></li>
-    <li><a href="products.html">PRODUCTS</a></li>
-    <li><a href="process.html">PROCESS</a></li>
-    <li><a href="partner.html" class="active">PARTNER</a></li>
-    <li><a href="studio.html">STUDIO</a></li>
+    <li><a href="coffee.html">MACHINE</a></li>
+    <li><a href="bean.html">BEAN</a></li>
+    <li><a href="products.html">FOOD</a></li>
+    <li><a href="interior.html">INTERIOR</a></li>
+    
+    <li><a href="partner.html" class="active">PARTNERSHIP</a></li>
   </ul>
     <button class="hamburger" id="hamburger" aria-label="메뉴">
     <span></span>
@@ -397,13 +395,14 @@
 </nav>
 <!-- 모바일 메뉴 -->
 <div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">HOME</a>
   <a href="about.html">ABOUT</a>
-  <a href="consulting.html">CONSULTING</a>
-  <a href="apartment.html">APARTMENT</a>
-  <a href="products.html">PRODUCTS</a>
-  <a href="process.html">PROCESS</a>
-  <a href="partner.html" class="active">PARTNER</a>
-  <a href="studio.html">STUDIO</a>
+  <a href="coffee.html">MACHINE</a>
+  <a href="bean.html">BEAN</a>
+  <a href="products.html">FOOD</a>
+  <a href="interior.html">INTERIOR</a>
+  
+  <a href="partner.html" class="active">PARTNERSHIP</a>
   <a href="contact.html">CONTACT</a>
   <div class="mobile-sns">
     <a href="https://www.instagram.com/ardivo.kr/" target="_blank">
@@ -414,8 +413,6 @@
     </a>
   </div>
 </div>
-
-
 
 <section class="page-hero" style="min-height:66vh">
   <div class="bg" style="background-image:url('bg.jpg')"></div>
@@ -504,6 +501,8 @@
   <div class="footer-bottom">
     <p class="footer-copy">© 2026 ARDIVO. All rights reserved.</p>
     <div class="footer-links">
+      <a href="process.html">진행 방식</a>
+      <a href="studio.html">STUDIO</a>
       <a href="partner.html">제품 제안</a>
       <a href="terms.html">이용약관</a>
       <a href="privacy.html">개인정보처리방침</a>
@@ -524,7 +523,6 @@
   });
   const io = new IntersectionObserver((es) => { es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .12 });
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
-
 
 </script>
 </body>
