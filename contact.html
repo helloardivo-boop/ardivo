@@ -315,6 +315,9 @@
     .footer-info { text-align: center; }
   }
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6Q7TSHY6KD"></script>
+<script src="ga.js"></script>
 </head>
 <body>
 
@@ -491,6 +494,7 @@
       item: item,
       message: message
     }).then(function() {
+      if (typeof gtag === 'function') gtag('event', 'generate_lead');
       alert('문의가 정상적으로 전송되었습니다. 빠르게 연락드리겠습니다.');
       document.querySelector('.form-row .form-group:nth-child(1) input').value = '';
       document.querySelector('.form-row .form-group:nth-child(2) input').value = '';
