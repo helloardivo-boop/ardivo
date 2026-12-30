@@ -949,6 +949,10 @@
   .brand-accent{width:56px;height:3px;background:#762F3D;margin-top:36px}
   @media (max-width:768px){.pc-br{display:none}.brand-accent{margin-left:auto;margin-right:auto}}
 
+  .brand-more{display:inline-block;margin-top:28px;padding:14px 32px;font-size:14px;letter-spacing:1px;color:var(--cream);text-decoration:none;border:1px solid #762F3D;transition:background .2s}
+  .brand-more:hover,.brand-more:focus-visible{background:#762F3D}
+  @media (max-width:768px){.brand-more{display:table;margin-left:auto;margin-right:auto}}
+
   /* v3: carousel + worries */
   .hero-title.en{font-family:'Cinzel',serif;letter-spacing:.06em;font-size:clamp(30px,5.2vw,64px);line-height:1.25}
   .hero-sub2{letter-spacing:.35em;font-size:clamp(11px,1.2vw,14px)}
@@ -1059,6 +1063,7 @@
         <p style="word-break:keep-all">장비의 성능부터 디자인과 디테일까지.<br>ARDIVO는 차별화된 장비와 제품을 통해 매장의 정체성과 완성도를 높이고,<br class="pc-br"> 한 단계 높은 공간을 추구합니다.</p>
       </div>
       <div class="brand-accent" aria-hidden="true"></div>
+      <a class="brand-more" href="about.html">아르디보 소개 →</a>
     </div>
   </div>
 </section>
@@ -1194,7 +1199,7 @@
   vis.observe(tr); set(0);
 })();
 </script>
-<style>.rise>*{opacity:0;transform:translateY(46px);transition:opacity 1.2s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}.rise.in>*{opacity:1;transform:none}.rise>h2{transition-delay:.2s}.rise>.brand-desc{transition-delay:.45s}@media(prefers-reduced-motion:reduce){.rise>*{opacity:1;transform:none;transition:none}}</style>
+<style>.rise>*{opacity:0;transform:translateY(46px);transition:opacity 1.2s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}.rise.in>*{opacity:1;transform:none}.rise>h2{transition-delay:.2s}.rise>.brand-desc{transition-delay:.45s}.rise>.brand-more{transition:opacity 1.2s ease .6s,transform 1.2s cubic-bezier(.2,.7,.2,1) .6s,background .2s}@media(prefers-reduced-motion:reduce){.rise>*{opacity:1;transform:none;transition:none}}</style>
 <script>(function(){var e=document.querySelector('.rise');new IntersectionObserver(function(x,o){if(x[0].isIntersecting){e.classList.add('in');o.disconnect()}},{threshold:.3}).observe(e)})();</script>
 </body>
 </html>
