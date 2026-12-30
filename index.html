@@ -943,6 +943,9 @@
   @media (max-width:768px){.scene-txt{padding:0 24px 70px}}
   @media (prefers-reduced-motion:reduce){.scene-txt{transition:none;opacity:1;transform:none}}
 
+  .hero video.hero-main{opacity:.75}
+  @media (max-aspect-ratio:1/1){.hero video.hero-main{object-fit:contain;object-position:center 18%;opacity:.9}}
+
   /* v3: carousel + worries */
   .hero-title.en{font-family:'Cinzel',serif;letter-spacing:.06em;font-size:clamp(30px,5.2vw,64px);line-height:1.25}
   .hero-sub2{letter-spacing:.35em;font-size:clamp(11px,1.2vw,14px)}
@@ -1027,8 +1030,8 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-img"></div>
-  <video autoplay muted loop playsinline>
-    <source src="hero-consulting.mp4" type="video/mp4" onerror="this.parentNode.remove()">
+  <video class="hero-main" autoplay muted loop playsinline poster="hero-main.jpg">
+    <source src="hero-main.mp4" type="video/mp4" onerror="this.parentNode.remove()">
   </video>
   <div class="hero-overlay"></div>
   <div class="hero-content">
