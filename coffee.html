@@ -415,6 +415,16 @@
   .m-copy{font-size:clamp(17px,2.4vw,34px);font-weight:700;letter-spacing:4px;color:var(--cream)}
   .m-bar{width:96px;height:5px;background:#A32D45;margin:24px auto}
 </style>
+<style>
+  .storm{padding:64px 20px 0;max-width:1140px;margin:0 auto}
+  .storm img{display:block;width:100%;height:auto}
+  .storm-main{position:relative;overflow:hidden;background:#000}
+  .storm-main img{filter:brightness(.62)}
+  .storm-main h2{position:absolute;left:0;right:0;top:55%;transform:translateY(-50%);margin:0;text-align:center;white-space:nowrap;
+    font-size:clamp(30px,7.4vw,86px);font-weight:800;font-style:italic;letter-spacing:2px;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.65)}
+  .storm-detail{margin-top:12px}
+  @media (max-width:640px){.storm{padding:32px 0 0}}
+</style>
 </head>
 <body>
 
@@ -478,6 +488,15 @@
     <h1 class="page-title">MACHINE</h1>
   </div>
 </div>
+
+<!-- ASTORIA STORM -->
+<section class="storm">
+  <div class="storm-main">
+    <img src="storm-main.jpg" alt="ASTORIA STORM 3그룹 에스프레소 머신">
+    <h2>ASTORIA STORM</h2>
+  </div>
+  <img class="storm-detail" src="storm-detail.jpg" alt="ASTORIA STORM 사용 장면">
+</section>
 
 <!-- 커피머신 가로 스크롤 -->
 <section class="bean-section" style="background:var(--dark)">
