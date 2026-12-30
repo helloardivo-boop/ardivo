@@ -967,6 +967,16 @@
   @media (max-width:768px){.brand-inner .brand-left h2{font-size:clamp(26px,7.6vw,34px)}.brand-inner .brand-accent{width:88px}.brand-inner .brand-desc,.brand-inner .brand-desc p{font-size:18px}}
   .rise>.brand-accent{transition-delay:.3s}
 
+  .cats{background:#060f1a;padding:96px 24px}
+  .cats-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:48px 24px}
+  .cat{display:block;text-decoration:none;color:var(--cream)}
+  .cat-img{display:block;overflow:hidden;aspect-ratio:8/5}
+  .cat-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .cat:hover img,.cat:focus-visible img{transform:scale(1.04)}
+  .cat-name{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-family:'Pretendard',sans-serif;font-size:clamp(20px,2.8vw,36px);font-weight:300;letter-spacing:-.01em;line-height:1.2}
+  .cat-name i{font-style:normal;color:#A32D45;font-weight:400}
+  @media (max-width:640px){.cats{padding:56px 20px}.cats-grid{grid-template-columns:1fr;gap:32px}.cat-name{font-size:24px}}
+
   /* v3: carousel + worries */
   .hero-title.en{font-family:'Cinzel',serif;letter-spacing:.06em;font-size:clamp(30px,5.2vw,64px);line-height:1.25}
   .hero-sub2{letter-spacing:.35em;font-size:clamp(11px,1.2vw,14px)}
@@ -1083,48 +1093,13 @@
 </section>
 
 <!-- WHAT WE DO -->
-<section class="carousel" aria-label="ARDIVO가 하는 일">
-  <div class="track">
-    <article class="scene" style="background-image:url(scene-machine.jpg)">
-      <video muted loop playsinline preload="metadata" poster="scene-machine.jpg"><source src="hero.mp4" type="video/mp4"></video>
-      <div class="scene-ov"></div>
-      <div class="scene-txt">
-        <p class="scene-no">01 · MACHINE</p>
-        <h2>커피머신</h2>
-        <a href="coffee.html" class="scene-link">더 알아보기</a>
-      </div>
-    </article>
-    <article class="scene" style="background-image:url(roasting.jpg)">
-      <video muted loop playsinline preload="metadata" poster="roasting.jpg"><source src="roasting.mp4" type="video/mp4"></video>
-      <div class="scene-ov"></div>
-      <div class="scene-txt">
-        <p class="scene-no">02 · BEAN</p>
-        <h2>원두</h2>
-        <a href="bean.html" class="scene-link">더 알아보기</a>
-      </div>
-    </article>
-    <article class="scene" style="background-image:url(pastry.jpg)">
-      <video muted loop playsinline preload="metadata" poster="pastry.jpg"><source src="pastry.mp4" type="video/mp4"></video>
-      <div class="scene-ov"></div>
-      <div class="scene-txt">
-        <p class="scene-no">03 · FOOD</p>
-        <h2>생지 · 에그타르트</h2>
-        <a href="products.html" class="scene-link">더 알아보기</a>
-      </div>
-    </article>
-    <article class="scene" style="background-image:url(scene-interior.jpg)">
-      <video muted loop playsinline preload="metadata" poster="scene-interior.jpg"><source src="scene-interior.mp4" type="video/mp4"></video>
-      <div class="scene-ov"></div>
-      <div class="scene-txt">
-        <p class="scene-no">04 · INTERIOR</p>
-        <h2>인테리어</h2>
-        <a href="interior.html" class="scene-link">더 알아보기</a>
-      </div>
-    </article>
+<section class="cats" aria-label="ARDIVO가 하는 일">
+  <div class="cats-grid">
+    <a class="cat" href="coffee.html"><span class="cat-img"><img src="cat-machine.jpg" alt="커피머신" loading="lazy" width="1200" height="750"></span><span class="cat-name">COFFEE MACHINE<i aria-hidden="true">›</i></span></a>
+    <a class="cat" href="bean.html"><span class="cat-img"><img src="cat-bean.jpg" alt="원두" loading="lazy" width="1200" height="750"></span><span class="cat-name">COFFEE BEAN<i aria-hidden="true">›</i></span></a>
+    <a class="cat" href="products.html"><span class="cat-img"><img src="cat-bakery.jpg" alt="베이커리 생지" loading="lazy" width="1200" height="750"></span><span class="cat-name">BAKERY<i aria-hidden="true">›</i></span></a>
+    <a class="cat" href="contact.html"><span class="cat-img"><img src="cat-oven.jpg" alt="베이커리 오븐" loading="lazy" width="1200" height="750"></span><span class="cat-name">OVEN<i aria-hidden="true">›</i></span></a>
   </div>
-  <button type="button" class="car-btn prev" aria-label="이전">‹</button>
-  <button type="button" class="car-btn next" aria-label="다음">›</button>
-  <div class="car-dots"><button type="button" aria-label="1번 장면"></button><button type="button" aria-label="2번 장면"></button><button type="button" aria-label="3번 장면"></button><button type="button" aria-label="4번 장면"></button></div>
 </section>
 
 <!-- CTA -->
