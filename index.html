@@ -1011,6 +1011,15 @@
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6Q7TSHY6KD"></script>
 <script src="ga.js"></script>
+<style>
+.has-sub{position:relative}.has-sub .sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);list-style:none;padding:14px 0 0;min-width:140px;visibility:hidden;opacity:0;transition:opacity .2s}
+.has-sub:hover .sub,.has-sub:focus-within .sub{visibility:visible;opacity:1}
+.has-sub .sub li{background:rgba(6,15,26,.98)}.has-sub .sub a{justify-content:center;padding:13px 20px;white-space:nowrap;letter-spacing:1px}
+.mobile-menu a.m-sub{padding:12px 32px 12px 52px;font-size:12px;letter-spacing:1px}.mobile-menu.open{max-height:80vh;overflow-y:auto}
+.coffee-tabs{display:flex;justify-content:center;border-bottom:1px solid rgba(192,192,192,.18);background:var(--dark)}
+.coffee-tabs a{padding:22px 40px;color:var(--cream);text-decoration:none;font-size:15px;font-weight:600;opacity:.6;border-bottom:2px solid transparent}
+.coffee-tabs a.on,.coffee-tabs a:hover{opacity:1;border-bottom-color:var(--red)}
+</style>
 </head>
 <body>
 
@@ -1022,7 +1031,7 @@
   <ul class="nav-links">
     <li><a href="products.html">BAKERY</a></li>
     <li><a href="coffee.html">EQUIPMENT</a></li>
-    <li><a href="bean.html">COFFEE</a></li>
+    <li class="has-sub"><a href="bean.html">COFFEE</a><ul class="sub"><li><a href="machine.html">커피머신</a></li><li><a href="bean.html">원두</a></li></ul></li>
     <li><a href="interior.html">PROJECT</a></li>
     <li><a href="contact.html">CONTACT</a></li>
     <li><a href="about.html">BRAND</a></li>
@@ -1048,6 +1057,8 @@
   <a href="products.html">BAKERY</a>
   <a href="coffee.html">EQUIPMENT</a>
   <a href="bean.html">COFFEE</a>
+  <a class="m-sub" href="machine.html">커피머신</a>
+  <a class="m-sub" href="bean.html">원두</a>
   <a href="interior.html">PROJECT</a>
   <a href="contact.html">CONTACT</a>
   <a href="about.html">BRAND</a>
@@ -1098,7 +1109,7 @@
 <!-- WHAT WE DO -->
 <section class="cats" aria-label="ARDIVO가 하는 일">
   <div class="cats-grid">
-    <a class="cat" href="coffee.html"><span class="cat-img"><img src="cat-machine.jpg" alt="커피머신" loading="lazy" width="1200" height="750"></span><span class="cat-name">COFFEE MACHINE<i aria-hidden="true">›</i></span></a>
+    <a class="cat" href="machine.html"><span class="cat-img"><img src="cat-machine.jpg" alt="커피머신" loading="lazy" width="1200" height="750"></span><span class="cat-name">COFFEE MACHINE<i aria-hidden="true">›</i></span></a>
     <a class="cat" href="bean.html"><span class="cat-img"><img src="cat-bean.jpg" alt="원두" loading="lazy" width="1200" height="750"></span><span class="cat-name">COFFEE BEAN<i aria-hidden="true">›</i></span></a>
     <a class="cat" href="products.html"><span class="cat-img"><img src="cat-bakery.jpg" alt="베이커리 생지" loading="lazy" width="1200" height="750"></span><span class="cat-name">BAKERY<i aria-hidden="true">›</i></span></a>
     <a class="cat" href="coffee.html"><span class="cat-img"><img src="cat-oven.jpg" alt="베이커리 오븐" loading="lazy" width="1200" height="750"></span><span class="cat-name">EQUIPMENT<i aria-hidden="true">›</i></span></a>
