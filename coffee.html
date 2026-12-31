@@ -415,7 +415,16 @@
   .m-copy{font-size:clamp(17px,2.4vw,34px);font-weight:700;letter-spacing:4px;color:var(--cream)}
   .m-bar{width:96px;height:5px;background:#A32D45;margin:24px auto}
 </style>
-<style>.page-hero .hero-overlay{opacity:.3}.page-hero .hero-inner{text-shadow:0 2px 14px rgba(0,0,0,.8)}</style>
+<style>body .page-hero{height:100vh;height:100svh;min-height:520px;max-height:960px;justify-content:flex-start;text-align:left;background:var(--dark)}
+body .page-hero video{top:90px!important;left:auto!important;right:0!important;height:calc(100% - 90px)!important;width:auto!important;max-width:100%;aspect-ratio:9/7;-webkit-mask-image:linear-gradient(to right,transparent,#000 28%);mask-image:linear-gradient(to right,transparent,#000 28%)}
+body .page-hero .hero-overlay,body .page-hero .hero-bg{display:none}
+body .page-hero .hero-inner{padding:90px 0 0 6vw;max-width:40vw;text-shadow:0 2px 14px rgba(0,0,0,.9)}
+body .page-hero .m-copy{font-size:clamp(20px,2.3vw,34px)!important;letter-spacing:3px!important;line-height:1.5}
+body .page-hero .m-bar{margin-left:0!important}body .page-hero .page-title{text-align:left!important}
+@media(max-width:900px){body .page-hero{height:auto;min-height:0;max-height:none;display:block;padding-top:82px;text-align:center}
+body .page-hero video{position:relative!important;z-index:2;display:block;top:auto!important;right:auto!important;width:100%!important;height:auto!important;-webkit-mask-image:none;mask-image:none}
+body .page-hero .hero-inner{max-width:none;padding:32px 24px 8px}
+body .page-hero .m-copy{font-size:18px!important}body .page-hero .m-bar{margin-left:auto!important}body .page-hero .page-title{text-align:center!important}}</style>
 </head>
 <body>
 
@@ -465,7 +474,7 @@
 </div>
 
 <div class="page-hero">
-  <div class="hero-bg"></div><video autoplay muted loop playsinline poster="equipment-hero.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><source src="equipment-hero.mp4" type="video/mp4"></video>
+  <div class="hero-bg"></div><video autoplay muted loop playsinline poster="equipment-oven.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><source src="equipment-oven.mp4" type="video/mp4"></video>
   <div class="hero-overlay"></div>
   <div class="hero-inner">
     <p class="m-copy">CRAFTED FOR PROFESSIONAL EXCELLENCE.</p>
