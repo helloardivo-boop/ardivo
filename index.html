@@ -1101,9 +1101,22 @@
     <a class="cat" href="coffee.html"><span class="cat-img"><img src="cat-machine.jpg" alt="커피머신" loading="lazy" width="1200" height="750"></span><span class="cat-name">COFFEE MACHINE<i aria-hidden="true">›</i></span></a>
     <a class="cat" href="bean.html"><span class="cat-img"><img src="cat-bean.jpg" alt="원두" loading="lazy" width="1200" height="750"></span><span class="cat-name">COFFEE BEAN<i aria-hidden="true">›</i></span></a>
     <a class="cat" href="products.html"><span class="cat-img"><img src="cat-bakery.jpg" alt="베이커리 생지" loading="lazy" width="1200" height="750"></span><span class="cat-name">BAKERY<i aria-hidden="true">›</i></span></a>
-    <a class="cat" href="contact.html"><span class="cat-img"><img src="cat-oven.jpg" alt="베이커리 오븐" loading="lazy" width="1200" height="750"></span><span class="cat-name">OVEN<i aria-hidden="true">›</i></span></a>
+    <a class="cat" href="coffee.html"><span class="cat-img"><img src="cat-oven.jpg" alt="베이커리 오븐" loading="lazy" width="1200" height="750"></span><span class="cat-name">EQUIPMENT<i aria-hidden="true">›</i></span></a>
   </div>
 </section>
+
+<!-- INSTALL STRIP -->
+<section class="strip" aria-label="설치 사례">
+  <div class="strip-track"><img src="img/i_done.jpg" alt="카페 바 시공 사례"><img src="img/astoria_front.jpg" alt="커피머신 설치 사례"><img src="img/i_wood.jpg" alt="카페 시공 사례"><img src="img/w2.jpg" alt="커피머신 설치 사례"><img src="img/i_granite.jpg" alt="카페 바 시공 사례"><img src="img/sanremo_bar.jpg" alt="커피머신 설치 사례"><img src="img/i_comm1.jpg" alt="커뮤니티 카페 사례"><img src="img/w4.jpg" alt="커피머신 설치 사례"><img src="img/i_long.jpg" alt="카페 시공 사례"><img src="img/w6.jpg" alt="커피머신 설치 사례"><img src="img/i_night.jpg" alt="카페 시공 사례"><img src="img/i_done.jpg" alt="" aria-hidden="true"><img src="img/astoria_front.jpg" alt="" aria-hidden="true"><img src="img/i_wood.jpg" alt="" aria-hidden="true"><img src="img/w2.jpg" alt="" aria-hidden="true"><img src="img/i_granite.jpg" alt="" aria-hidden="true"><img src="img/sanremo_bar.jpg" alt="" aria-hidden="true"><img src="img/i_comm1.jpg" alt="" aria-hidden="true"><img src="img/w4.jpg" alt="" aria-hidden="true"><img src="img/i_long.jpg" alt="" aria-hidden="true"><img src="img/w6.jpg" alt="" aria-hidden="true"><img src="img/i_night.jpg" alt="" aria-hidden="true"></div>
+</section>
+<style>
+.strip{overflow:hidden;background:var(--dark);padding:0 0 56px}
+.strip-track{display:flex;width:max-content;animation:strip 60s linear infinite}
+.strip-track img{display:block;width:360px;height:250px;object-fit:cover;margin-right:12px}
+@keyframes strip{to{transform:translateX(-50%)}}
+@media(max-width:720px){.strip{padding-bottom:36px}.strip-track{animation-duration:45s}.strip-track img{width:230px;height:165px;margin-right:8px}}
+@media(prefers-reduced-motion:reduce){.strip{overflow-x:auto}.strip-track{animation:none}}
+</style>
 
 <!-- CTA -->
 <section class="cta-section" id="contact">
