@@ -1,16 +1,17 @@
 # 아르디보 (ARDIVO)
 
-> 아르디보(ARDIVO)는 커피머신 판매·설치, 카페 원두 납품, 냉동 생지·에그타르트, 카페 인테리어를 함께하는 커피 전문 업체입니다.
+> 아르디보(ARDIVO)는 베이커리 카페에 필요한 냉동 생지, 오븐·장비, 커피머신, 맞춤 원두, 인테리어를 함께하는 전문 업체입니다.
 
 - 전화: 010-3094-8566
 - 이메일: hello.ardivo@gmail.com
 - 주소: 경기도 시흥시 수풀안길 9-36, 315호
 
 ## 서비스
-- [커피머신 판매·설치](https://ardivo.co.kr/coffee.html): 빅토리아 아르두이노, 산레모, 아스토리아 등 하이엔드 커피머신을 매장에 맞게 제안하고 설치합니다.
-- [카페 원두 납품](https://ardivo.co.kr/bean.html): 카페와 사무실에 원두를 납품합니다. 커스텀 블렌드, 싱글오리진, 디카페인 원두 상담.
-- [냉동 생지·에그타르트 납품](https://ardivo.co.kr/products.html): 카페에서 바로 구워 내는 냉동 생지와 에그타르트 납품 상담.
-- [카페 인테리어](https://ardivo.co.kr/interior.html): 머신 자리와 동선부터 보는 카페 인테리어. 공간 설계, 도면, 시공, 오픈 준비까지 상담합니다.
+- [베이커리 냉동 생지 납품](https://ardivo.co.kr/products.html): 크루아상, 초콜릿 헤이즐넛 크루아상, 과일 필링 페이스트리, 메이플 피칸, 시나몬 스월, 에그타르트 등. 그 밖의 품목은 문의.
+- [오븐·베이커리 장비 판매·설치](https://ardivo.co.kr/coffee.html): 우녹스·스메그 컨벡션 오븐, 스메그 발효기, 소프트밀 데크 오븐·도우컨디셔너·컨벡션 미니·미니 발효기.
+- [커피머신 판매·설치](https://ardivo.co.kr/machine.html): Slayer, Astoria, Kees van der Westen, Faema, Sanremo, CIME, Prisma, Magister 모델.
+- [매장 맞춤 커스텀 원두](https://ardivo.co.kr/bean.html): 매장이 원하는 맛과 가격에 맞춰 원두를 셋팅해 카페·사무실에 납품.
+- [카페 맞춤 인테리어](https://ardivo.co.kr/interior.html): 메뉴, 동선, 장비 자리를 먼저 보고 설계. 도면, 시공, 오픈 준비까지 상담.
 
 ## 안내
 - [아르디보 소개](https://ardivo.co.kr/about.html)
